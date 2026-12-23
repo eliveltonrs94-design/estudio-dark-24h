@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Estúdio Dark 24H: crie vídeos animados com IA sem mostrar o rosto</title>
-<meta name="description" content="Crie seu canal dark e publique seu primeiro vídeo animado, com a IA fazendo o trabalho pesado. R$ 97 no lançamento, 7 dias de garantia.">
+<meta name="description" content="Crie seu canal dark e publique seu primeiro vídeo animado, com a IA fazendo o trabalho pesado.">
 <meta property="og:title" content="Estúdio Dark 24H">
 <meta property="og:description" content="Vídeos animados com IA, sem mostrar o rosto e sem saber desenhar.">
 <meta property="og:image" content="https://eliveltonrs94-design.github.io/estudio-dark-24h/m/og.jpg"><meta property="og:url" content="https://eliveltonrs94-design.github.io/estudio-dark-24h/"><meta property="og:type" content="website">
@@ -88,6 +88,7 @@ footer{padding:36px 0;font-size:14px;color:var(--mut);border-top:1px solid var(-
 .fix .w{display:flex;justify-content:space-between;align-items:center;gap:14px}
 .fix .btn{padding:11px 22px;font-size:17px;white-space:nowrap}
 .fix b{font-weight:800}.fix span{font-size:15px;line-height:1.3}
+.esconder{display:none}
 .vt{text-align:center}
 .vt h1{font-size:clamp(34px,4.6vw,56px);max-width:19em;margin-inline:auto}
 .ass{color:#e4d8f0;margin:14px 0 20px}
@@ -102,9 +103,11 @@ footer{padding:36px 0;font-size:14px;color:var(--mut);border-top:1px solid var(-
 <div class="vt">
 <h1>Crie seu canal dark e publique seu primeiro vídeo animado em <em>24 horas</em></h1>
 <p class="ass">Assista à aula: 4 minutos e 44 segundos, com som.</p>
-<div class="vsl"><vturb-smartplayer id="vid-6b2bd7cd6606afec2855d54d" style="display:block;margin:0 auto;width:100%"><div class="vturb-player-placeholder" style="position:relative;width:100%;padding:56.25% 0 0;z-index:0;background-color:black"></div></vturb-smartplayer><script>var s=document.createElement("script");s.src="https://scripts.converteai.net/5fe369eb-d6a6-4207-ae8d-051522ba7628/players/6b2bd7cd6606afec2855d54d/v4/player.js",s.async=!0,document.head.appendChild(s);</script></div>
-<a class="btn" data-b="topo" href="https://pay.kiwify.com.br/AocgIN1">Quero montar meu canal</a>
-<p class="sm">R$ 97 no lançamento. Depois, R$ 197. Garantia de 7 dias.</p>
+<div class="vsl"><vturb-smartplayer id="vid-6b2bd7cd6606afec2855d54d" style="display:block;margin:0 auto;width:100%"><div class="vturb-player-placeholder" style="position:relative;width:100%;padding:56.25% 0 0;z-index:0;background-color:black"></div></vturb-smartplayer><script>var s=document.createElement("script");s.src="https://scripts.converteai.net/5fe369eb-d6a6-4207-ae8d-051522ba7628/players/6b2bd7cd6606afec2855d54d/v4/player.js",s.async=!0;s.onerror=function(){mostrar()};document.head.appendChild(s);
+/* A oferta aparece quando a aula fala o preço (3:33). Se o player não carregar, aparece sozinha. */
+function mostrar(){document.querySelectorAll(".esconder").forEach(function(e){e.style.display="block"})}
+(function(){var p=document.querySelector("vturb-smartplayer"),ok=false;p.addEventListener("player:ready",function(){ok=true;p.displayHiddenElements(213,[".esconder"],{persist:true})});setTimeout(function(){if(!ok)mostrar()},25000)})();</script></div>
+<div class="esconder"><a class="btn" data-b="topo" href="https://pay.kiwify.com.br/AocgIN1">Quero montar meu canal</a></div>
 </div></div></header>
 
 <section class="res"><div class="w hero"><div>
@@ -151,7 +154,7 @@ footer{padding:36px 0;font-size:14px;color:var(--mut);border-top:1px solid var(-
 <p class="mut" style="font-size:16px">Também são pedidos mil inscritos e conteúdo original. Há um caminho por visualizações de Shorts. Quem aprova o canal é o YouTube, e não prometemos ganhos. Fonte: <a style="color:inherit" href="https://support.google.com/youtube/answer/12843009?hl=pt-BR">Ajuda do YouTube</a>.</p></div>
 </div></section>
 
-<section id="oferta"><div class="w g2">
+<section id="oferta" class="esconder"><div class="w g2">
 <div><h2>O que você recebe</h2>
 <ul class="rec">
 <li><b>IA de produção para o Claude.</b> Conduz tudo, do tema ao vídeo montado.</li>
@@ -175,11 +178,11 @@ footer{padding:36px 0;font-size:14px;color:var(--mut);border-top:1px solid var(-
 <details><summary>Posso fazer um vídeo por dia?</summary><p>Depende do tamanho do vídeo, dos seus créditos e da sua prática. Vídeos repetidos e feitos em massa podem perder a monetização, então cada um precisa ter história própria.</p></details>
 <details><summary>Preciso de computador?</summary><p>Sim. A IA trabalha no navegador e salva os arquivos em uma pasta do seu computador.</p></details>
 <details><summary>E se eu não gostar?</summary><p>Peça o reembolso em até 7 dias.</p></details>
-<p style="margin-top:34px"><a class="btn" data-b="faq" href="https://pay.kiwify.com.br/AocgIN1">Quero montar meu canal</a></p>
+<p class="esconder" style="margin-top:34px"><a class="btn" data-b="faq" href="https://pay.kiwify.com.br/AocgIN1">Quero montar meu canal</a></p>
 </div></section>
 
 <footer><div class="w">Estúdio Dark 24H. Resultados variam. Este site não é ligado ao YouTube, à Meta, ao CapCut nem à Anthropic.</div></footer>
-<div class="fix"><div class="w"><span><b>R$ 97</b> no lançamento<br>Depois, R$ 197</span><a class="btn" data-b="barra" href="https://pay.kiwify.com.br/AocgIN1">Começar agora</a></div></div>
+<div class="fix esconder"><div class="w"><span><b>R$ 97</b> no lançamento<br>Depois, R$ 197</span><a class="btn" data-b="barra" href="https://pay.kiwify.com.br/AocgIN1">Começar agora</a></div></div>
 <script>
 (function(){var q=new URLSearchParams(location.search);
 document.querySelectorAll('a[data-b]').forEach(function(a){var u=new URL(a.href);u.searchParams.set('src',q.get('src')||'pagina');['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){if(q.get(k))u.searchParams.set(k,q.get(k))});a.href=u;a.addEventListener('click',function(){if(window.fbq)fbq('trackCustom','CliqueComprar',{botao:a.dataset.b})})});
